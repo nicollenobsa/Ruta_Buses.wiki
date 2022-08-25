@@ -1,4 +1,5 @@
 Planeacion
+[contrato] (ver_contrato)
  alaisis
  diseño
  construccion
