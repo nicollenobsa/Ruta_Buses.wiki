@@ -1,1 +1,6 @@
-1234
+Planeacion
+ alaisis
+ diseño
+ construccion
+ pruebas
+ implementacion 
