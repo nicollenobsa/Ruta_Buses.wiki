@@ -10,4 +10,4 @@
 
 *Cronograma
 
-[Cronograma Aplicacion APP](https://github.com/nicollenobsa/Ruta_Buses/files/9457210/Cronograma.Aplicacion.APP.xls)
+[Cronograma Aplicacion APP](https://github.com/nicollenobsa/Ruta_Buses/files/9531463/Cronograma.Aplicacion.APP.xls)
