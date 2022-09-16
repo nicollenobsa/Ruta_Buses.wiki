@@ -1,2 +1,1 @@
-* Requerimientpos
-* fgh
+* [Requermientos](https://github.com/nicollenobsa/Ruta_Buses/wiki/Requerimientos)
