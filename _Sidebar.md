@@ -4,3 +4,4 @@ Planeación
 * [Cronograma](https://github.com/nicollenobsa/Ruta_Buses/wiki/Cronograma)
 
 Análisis
+* [Requermientos](https://github.com/nicollenobsa/Ruta_Buses/wiki/Requerimientos)
