@@ -7,6 +7,6 @@ Análisis
 * [Requermientos](https://github.com/nicollenobsa/Ruta_Buses/wiki/Requerimientos)
 
 Construcción 
-
+* [Diagrama de Clases](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-de-Clases)
 
 Implementación 
