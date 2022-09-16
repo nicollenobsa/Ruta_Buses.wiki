@@ -1,4 +1,6 @@
-Planeacion
+Planeación
 * [Contrato](https://github.com/nicollenobsa/Ruta_Buses/wiki/Contrato)  
 * [Acta de Inicio](https://github.com/nicollenobsa/Ruta_Buses/wiki/Acta-de-Inicio)
 * [Cronograma](https://github.com/nicollenobsa/Ruta_Buses/wiki/Cronograma)
+
+Análisis
