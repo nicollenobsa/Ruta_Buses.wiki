@@ -24,7 +24,7 @@
 | | 5. Validar la fecha de cita sea mayor a hoy|
 | | 6. Validar el tipo de fecha según la edad
 
-## Excepciones
+## Flujo Alterno
 
 | Paso | Solución|
 | -----| ---- |
