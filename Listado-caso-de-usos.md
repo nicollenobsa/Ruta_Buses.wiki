@@ -1,4 +1,4 @@
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
 | [CU01](CU01-crear-cita) | Crear Cita.   | Alta |
-| [CU02](CU02-Finalizar recorrido del conductor) | Finalizar Recorrido.   |[x] Alta- Media- Baja |
+| [CU02](CU02-Finalizar-recorrido-del-conductor) | Finalizar Recorrido.   |[x] Alta- Media- Baja |
