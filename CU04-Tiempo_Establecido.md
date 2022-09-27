@@ -7,7 +7,7 @@
 | Nombre | Estimar un tiempo establecido |
 | Descripción | Cuando el conductor haya finalizado su recorrido, se le estimara un tiempo de 15 minutos donde el conductor deberá tomara un descanso, ya cuando se haya cumplido el tiempo, el conductor podrá nuevamente retomar su ruta ingresando nuevamente sus datos.  |
 | Datos entrada| Nombre y número Cedula  |
-| Datos salida| Mensaje alerta: "No ha tomado su tiempo de descanso" o Mensaje alerta: "Inicio el recorrido"  |
+| Datos salida| Mensaje alerta: "Inicio un nuevo recorrido"  |
 | Requerimiento  base  | RQ04 |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
@@ -35,8 +35,8 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 4. Validar que se haya cumplido el tiempo de descanso  | 3.1. Si el tiempo no se ha cumplido, no puede iniciar una nueva ruta  |
-|  | 3.2. Mensaje en pantalla "No ha tomado su tiempo de descanso"|
+| 4. Validar que se haya cumplido el tiempo de descanso  | 4.1. Si el tiempo no se ha cumplido, no puede iniciar una nueva ruta  |
+|  | 4.2. Mensaje en pantalla "No ha tomado su tiempo de descanso"|
 
 
 ## Excepciones 
