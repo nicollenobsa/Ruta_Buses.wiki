@@ -33,7 +33,7 @@
 |  | 3.3. Volver a la pantalla de Finalizar recorrido|
 
 
-##Excepciones 
+## Excepciones 
 
 | Excepciones | Solución |
 | -----| ---- |
