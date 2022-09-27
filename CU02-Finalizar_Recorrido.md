@@ -7,7 +7,7 @@
 | Nombre | Finalizar recorrido del conductor |
 | Descripción | Para notificar que el conductor ya finalizo su recorrido, el conductor deberá digitar su número de cedula, para la identificación solo se aceptan números .  |
 | Datos entrada| Identificación |
-| Datos salida| Mensaje alerta: "Ya finalizo el recorrido" |
+| Datos salida| Mensaje alerta: "Finalizo el recorrido, Gracias" |
 | Requerimiento  base  | RQ02 |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
