@@ -4,8 +4,8 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Nicolle - 26/09/2022 |
-| Nombre | Estimar un tiempo establecido |
-| Descripción | Cuando el conductor haya finalizado su recorrido, se le estimara un tiempo de 15 minutos donde el conductor deberá tomara un descanso, ya cuando se haya cumplido el tiempo, el conductor podrá nuevamente retomar su ruta ingresando nuevamente sus datos.  |
+| Nombre | Alerta de tiempo para el conductor |
+| Descripción | Cuando el conductor haya finalizado su recorrido, se le dara un tiempo de 15 minutos donde el conductor deberá tomara un descanso, ya cuando se haya cumplido el tiempo, el conductor podrá nuevamente retomar su ruta ingresando nuevamente sus datos.  |
 | Datos entrada| Nombre y número Cedula  |
 | Datos salida| Mensaje alerta: "Inicio un nuevo recorrido"  |
 | Requerimiento  base  | RQ04 |
