@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Nicolle - 26/09/2022 |
 | Nombre | Alerta de tiempo para el conductor |
-| Descripción | Cuando el conductor haya finalizado su recorrido, se le dara un tiempo de 15 minutos donde el conductor deberá tomara un descanso, ya cuando se haya cumplido el tiempo, el conductor podrá nuevamente retomar su ruta ingresando nuevamente sus datos.  |
+| Descripción | Cuando el conductor haya finalizado su recorrido, se le dará un tiempo de 15 minutos donde el conductor deberá tomara un descanso, ya cuando se haya cumplido el tiempo, el conductor podrá nuevamente retomar su ruta ingresando nuevamente sus datos.  |
 | Datos entrada| Nombre y número Cedula  |
 | Datos salida| Mensaje alerta: "Inicio un nuevo recorrido"  |
 | Requerimiento  base  | RQ04 |
@@ -31,12 +31,11 @@
 | 3. Validar que los datos no estén vacíos  | 3.1. Si los datos están vacíos, no se almacena  |
 |  | 3.2. Mensaje en pantalla "Los datos están vacíos, intente de nuevo"|
 
-## Flujo Alterno
 
 | Paso | Solución|
 | -----| ---- |
-| 4. Validar que se haya cumplido el tiempo de descanso  | 4.1. Si el tiempo no se ha cumplido, no puede iniciar una nueva ruta  |
-|  | 4.2. Mensaje en pantalla "No ha tomado su tiempo de descanso"|
+| 4. Validar que se haya cumplido el tiempo de descanso  | 4.1. Si no ha cumplido el tiempo de descanso, no puede iniciar una nueva ruta  |
+|  | 4.2. Mensaje en pantalla: “No ha tomado su tiempo de descanso, intente en unos minutos”"|
 
 
 ## Excepciones 
