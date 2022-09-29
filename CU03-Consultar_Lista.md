@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Nicolle - 26/09/2022 |
 | Nombre | Consultar lista del conductor y rutas  |
-| Descripción | Se presentara una lista , el cual mostrara una lista con: Nombre del conductor, Hora en la que inicio el recorrido, Hora en la que finalizo el recorrido y la Ruta que tenia cada conductor. |
+| Descripción | Se presentara una lista , el cual mostrara: Nombre del conductor, Hora en la que inicio el recorrido, Hora en la que finalizo el recorrido y la Ruta que tenia cada conductor. |
 | Datos entrada| N/A |
 | Datos salida| N/A|
 | Requerimiento  base  | RQ03 |
