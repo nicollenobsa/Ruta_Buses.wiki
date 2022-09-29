@@ -18,7 +18,7 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Hacer clic sobre botón "Bases de Datos"| 2. Mostrar Base de Datos  |
+| 1. Hacer clic sobre botón "Consultar"| 2. . Mostrar lista con el nombre de conductor, hora inicio de recorrido, hora que finalizo recorrido y la ruta que tenía dicho conductor  |
 
 
 ## Excepciones 
