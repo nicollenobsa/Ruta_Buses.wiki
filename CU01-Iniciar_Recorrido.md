@@ -37,4 +37,4 @@
 
 | Excepciones | Solución |
 | -----| ---- |
-| Error en acción de persistencia | Mostrar en pantalla un mensaje al usuario final presentando la causa del error. |
+| Error en acción de persistencia | Mostrar en pantalla un mensaje al usuario final que existe un error . |
