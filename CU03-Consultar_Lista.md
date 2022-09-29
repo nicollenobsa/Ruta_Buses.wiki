@@ -1,4 +1,4 @@
-### Bases de Datos
+### Consultar Lista
 ## Identificación
 
 | Campo| Información|
