@@ -21,7 +21,7 @@
 | 1. Digitar el dato de entrada |  |
 | 2. Hacer clic sobre botón "Listo"| 3. Validar que los datos no estén vacíos  |
 | | 4. Validar que se haya cumplido el tiempo de descanso |
-| | 5. Generar un mensaje de: "Inicio el recorrido" |
+| | 5. Generar un mensaje de: "Inicio un nuevo recorrido" |
 
 
 ## Flujo Alterno
