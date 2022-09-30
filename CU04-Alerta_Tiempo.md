@@ -35,7 +35,7 @@
 | Paso | Solución|
 | -----| ---- |
 | 4. Validar que se haya cumplido el tiempo de descanso  | 4.1. Si no ha cumplido el tiempo de descanso, no puede iniciar una nueva ruta  |
-|  | 4.2. Mensaje en pantalla: “No ha tomado su tiempo de descanso, intente en unos minutos”"|
+|  | 4.2. Mensaje en pantalla: “No ha tomado su tiempo de descanso...”|
 
 
 ## Excepciones 
