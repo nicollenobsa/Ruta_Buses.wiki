@@ -4,4 +4,4 @@
 | [CU02](CU02-Finalizar_Recorrido) | Finalizar recorrido del conductor.   |[x] Alta- Media- Baja |
 | [CU03](CU03-Consultar_Lista) | Consultar lista del conductor y rutas realizadas.   |[x] Alta- Media- Baja |
 | [CU04](CU04-Alerta_Tiempo) | Alerta de tiempo para el conductor| Alta- [x] Media- Baja |
-| [CU05](CU04-Conteo_Tiempo) | Conteo del tiempo para el descanso del conductor | Alta- [x] Media- Baja |
+| [CU05](CU04-Conteo_Tiempo) | Conteo de tiempo para el descanso del conductor | Alta- [x] Media- Baja |
