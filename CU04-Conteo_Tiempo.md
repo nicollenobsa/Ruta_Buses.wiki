@@ -11,7 +11,7 @@
 | Requerimiento  base  | RQ05 |
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![Tiempo estimado](https://user-images.githubusercontent.com/112134352/192414150-70b687d9-74f8-4587-bf2f-eea46b439da9.png)
+| Mockup|![Conteo de tiempo drawio](https://user-images.githubusercontent.com/112134352/193167123-2115836d-c43d-4ec7-9835-63ce8c65f78e.png)
 
 
 ## Flujo
