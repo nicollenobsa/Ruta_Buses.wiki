@@ -11,7 +11,7 @@ Análisis
 
 
 Diseño
-
+* [Diagrama de Conceptos](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-de-Conceptos)
 
 Construcción 
 
