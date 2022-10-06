@@ -9,6 +9,10 @@ Análisis
 * [Diagrama Casos de Uso](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-Caso-de-usos/_edit)
 * [Diagrama de Clases](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-de-Clases)
 
+
+Diseño
+
+
 Construcción 
 
 
