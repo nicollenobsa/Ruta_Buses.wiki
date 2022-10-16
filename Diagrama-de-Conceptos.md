@@ -1,1 +1,1 @@
-[concepto](https://github.com/nicollenobsa/Ruta_Buses/issues/12#issue-1410508423)
+![diagrama concepto](https://user-images.githubusercontent.com/112134352/196041441-3a6a3b6f-fc59-4a7f-b8b2-566b4ffc2301.png)
