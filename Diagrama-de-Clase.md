@@ -1,1 +1,1 @@
-adfxghj
+![diagrama clase](https://user-images.githubusercontent.com/112134352/196046241-02429f54-9c4b-41a9-93d5-10289e6d8031.png)
