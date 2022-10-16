@@ -1,1 +1,1 @@
-saadf
+[concepto](https://github.com/nicollenobsa/Ruta_Buses/issues/12#issue-1410508423)
