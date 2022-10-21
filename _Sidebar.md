@@ -13,7 +13,7 @@ Análisis
 Diseño
 * [Diagrama de Conceptos](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-de-Conceptos)
 * [Diagrama de Clase](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-de-Clase)
-* [Diagrama Entidad-Relación](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-Entidad-Relacion)
+* [Modelo Entidad-Relación](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-Entidad-Relacion)
 
 Construcción 
 
