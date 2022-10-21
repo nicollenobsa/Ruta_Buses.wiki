@@ -16,6 +16,6 @@ Diseño
 * [Modelo Entidad-Relación](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-Entidad-Relacion)
 
 Construcción 
-
+* Pruebas unitarias
 
 Implementación 
