@@ -7,5 +7,6 @@ Estudiante de Ingeniería de Sistemas
 Proyecto Ruta de Bus 
 
 | Desarrollador | 
+|-------------------------|
 |Nicolle Vanessa Nobsa Mesa|
 |nnobsam@ucentral.edu.co  |
