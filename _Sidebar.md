@@ -6,7 +6,7 @@ Planeación
 Análisis
 * [Requermientos](https://github.com/nicollenobsa/Ruta_Buses/wiki/Requerimientos)
 * [Acta de Requerimientos ](https://github.com/nicollenobsa/Ruta_Buses/wiki/Acta-de-Requerimientos/_edit)
-* [Casos de Uso](https://github.com/nicollenobsa/Ruta_Buses/wiki/Listado-caso-de-usos/_edit)
+* [Lista de Casos de Uso](https://github.com/nicollenobsa/Ruta_Buses/wiki/Listado-caso-de-usos/_edit)
 * [Diagrama Casos de Uso](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-Caso-de-usos/_edit)
 
 
