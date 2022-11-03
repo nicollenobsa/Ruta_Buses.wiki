@@ -11,7 +11,7 @@ Análisis
 
 
 Diseño
-* [Diagrama de Conceptos](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-de-Conceptos)
+* [Modelo de Dominio](https://github.com/nicollenobsa/Ruta_Buses/wiki/Modelo-de-Dominio/_edit)
 * [Diagrama de Clase](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-de-Clase)
 * [Modelo Entidad-Relación](https://github.com/nicollenobsa/Ruta_Buses/wiki/Diagrama-Entidad-Relacion)
 
