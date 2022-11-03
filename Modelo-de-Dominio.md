@@ -1,1 +1,1 @@
-![diagrama concepto](https://user-images.githubusercontent.com/112134352/196041441-3a6a3b6f-fc59-4a7f-b8b2-566b4ffc2301.png)
+![Modelo de dominio](https://user-images.githubusercontent.com/112134352/199856767-95fcd440-121e-4148-9f80-8ae47db6905d.png)
