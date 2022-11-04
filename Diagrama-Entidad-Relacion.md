@@ -1,1 +1,1 @@
-![entidad](https://user-images.githubusercontent.com/112134352/197247374-73a475e8-164d-45fd-b913-a86fec967c97.png)
+![Diagrama en blanco (9)](https://user-images.githubusercontent.com/112134352/200040687-255d466a-7aa4-4276-97ae-101a86f4d098.png)
