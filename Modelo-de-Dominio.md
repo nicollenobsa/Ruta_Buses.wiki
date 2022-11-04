@@ -1,1 +1,1 @@
-![concepto](https://user-images.githubusercontent.com/112134352/199860100-2501f406-a93e-4740-9f48-1625a20ed97e.png)
+![Diagrama en blanco (6)](https://user-images.githubusercontent.com/112134352/200033060-8913d17f-4015-4ef0-bb3d-f342456ddc6b.png)
